@@ -1,0 +1,22 @@
+# FastAPI framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Data processing
+duckdb==1.5.1 
+pandas==2.1.4
+pyarrow==14.0.2
+
+# Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# HTTP client for Azure
+httpx==0.26.0
+
+# Utilities
+python-dotenv==1.0.0
