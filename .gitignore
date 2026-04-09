@@ -1,0 +1,55 @@
+# Entornos y dependencias locales
+.venv/
+venv/
+env/
+.python-version
+
+# Bytecode y caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Variables de entorno (no subir credenciales)
+.env
+.env.local
+.env.*.local
+
+# Logs y dumps locales
+*.log
+error.logs
+logs/
+
+# IDEs y herramientas
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cursor / agent (opcional: descomenta si no quieres versionar reglas locales)
+# .cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# DuckDB / datos locales de prueba
+*.duckdb
+*.duckdb.wal
