@@ -1,5 +1,5 @@
 """
-Rate Limiting para RH-Engine API v2
+Rate Limiting para AZA API v2
 
 Estrategia:
 - Rate limiting simple basado en IP

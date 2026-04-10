@@ -1,5 +1,5 @@
 """
-Sistema de Caché para RH-Engine API
+Sistema de Caché para AZA API
 
 Estrategia:
 - Caché en memoria con TTL configurable

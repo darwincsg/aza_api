@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = 30
     
     # API
-    api_title: str = "RH-Engine API"
+    api_title: str = "AZA API"
     api_version: str = "2.0.0"
     debug: bool = False
     

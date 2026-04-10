@@ -1,5 +1,5 @@
 """
-RH-Engine API - DataLake con Predicate Pushdown via DuckDB
+AZA API - DataLake con Predicate Pushdown via DuckDB
 """
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -20,7 +20,7 @@ app = FastAPI(
     title=settings.api_title,
     version=settings.api_version,
     description="""
-## RH-Engine API - DataLake con Predicate Pushdown
+## AZA API - DataLake con Predicate Pushdown
 
 API REST para consulta optimizada de datos de pesaje de camiones desde Azure DataLake.
 

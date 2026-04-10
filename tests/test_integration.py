@@ -1,5 +1,5 @@
 """
-Tests de integración para RH-Engine API
+Tests de integración para AZA API
 
 Ejecutar: pytest tests/test_integration.py -v
 """

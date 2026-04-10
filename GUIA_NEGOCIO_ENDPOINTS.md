@@ -1,4 +1,4 @@
-# 📘 Guía de Negocio — RH-Engine API
+# 📘 Guía de Negocio — AZA API
 
 > **Documentación orientada a valor comercial y oportunidades de negocio**
 > 
@@ -1148,5 +1148,5 @@ Esta API no es solo una herramienta técnica — es una **plataforma de intelige
 
 ---
 
-*Documento generado para RH-Engine API — AZA*  
+*Documento generado para AZA API*  
 *Última actualización: 2026-04-09*

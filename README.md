@@ -1,4 +1,4 @@
-# 🚀 RH-Engine API
+# 🚀 AZA API
 
 DataLake API con **Predicate Pushdown via DuckDB** para consulta optimizada de datos de pesaje de camiones desde Azure Storage.
 
@@ -54,7 +54,7 @@ JWT_ALGORITHM=HS256
 ACCESS_TOKEN_EXPIRE_MINUTES=30
 
 # API
-API_TITLE=RH-Engine API
+API_TITLE=AZA API
 API_VERSION=1.0.0
 DEBUG=true
 
